@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messagerie | Invest Meet</title>
+    <link rel="stylesheet" href="../assets/css/messagerie1.css">
+</head>
+<body>
+    <div class="head">
+        <img src="../assets/img/meet.jpg" alt="Invest Meet" id="ph">
+        <h2 class="logo">INVEST MEET</h2>
+    </div>
+
+    <div class="messagerie-container">
+        <div class="contacts-list">
+            <h3>Contacts</h3>
+            <div class="contact active">
+                <img src="assets/img/user1.jpg" alt="Fatou Diallo">
+                <span>Fatou Diallo (Investisseur)</span>
+            </div>
+            <div class="contact">
+                <img src="assets/img/user2.jpg" alt="Jean Dupont">
+                <span>Jean Dupont (Porteur de projet)</span>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <h3>Nouvelle discussion</h3>
+                <p>Sélectionnez un contact pour commencer à discuter</p>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="empty-state">
+                    <img src="chat.png" alt="Discussion vide">
+                    <p>Aucun message échangé pour le moment</p>
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="message-input" placeholder="Écrivez votre message..." disabled>
+                <button id="send-btn" disabled>Envoyer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/messagerie.js"></script>
+</body>
+</html>

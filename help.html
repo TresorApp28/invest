@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Aide & FAQ</title>
+  <link rel="stylesheet" href="assets/css/help.css">
+</head>
+<body>
+   <div class="head">
+ <img src="assets/img/meet.jpg" alt="Invest Meet" id="ph"> <h2 class="logo"> INVEST MEET </h2> 
+    </div>
+    
+  <h1>Aide & Questions Fréquentes</h1>
+  <div class="faq">
+    <h3 onclick="toggle(this)">🔒 Comment réinitialiser mon mot de passe ?</h3>
+    <p>Allez sur la page « Mot de passe oublié », entrez votre email et suivez les instructions.</p>
+
+    <h3 onclick="toggle(this)">💡 Comment proposer un projet ?</h3>
+    <p>Connectez-vous comme porteur, puis allez dans "Créer un projet".</p>
+  </div>
+
+  <script>
+    function toggle(el) {
+      let p = el.nextElementSibling;
+      p.style.display = p.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>

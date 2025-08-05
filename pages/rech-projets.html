@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recherche de Projets | Invest Meet</title>
+    <link rel="stylesheet" href="../assets/css/rech-projets.css">
+</head>
+<body>
+    <div class="head">
+        <img src="../assets/img/meet.jpg" alt="Invest Meet" id="ph">
+        <h2 class="logo">INVEST MEET</h2>
+    </div>
+
+    <header>
+        <h1>Explorer les Projets</h1>
+        <nav>
+            <a href="pinvestisseur.html">Mon Profil</a>
+            <a href="index.html">Accueil</a>
+            <a href="deconnexion.html">Déconnexion</a>
+        </nav>
+    </header>
+
+    <section class="filtres">
+        <h2>Filtrer les projets</h2>
+        <form id="filtreForm">
+            <label for="domaine">Filtrer par domaine :</label>
+            <select name="domaine" id="domaine">
+                <option value="">-- Tous les domaines --</option>
+                <option value="agriculture">Agriculture</option>
+                <option value="technologie">Technologie</option>
+                <option value="santé">Santé</option>
+                <option value="éducation">Éducation</option>
+                <option value="énergie">Énergie</option>
+            </select>
+        </form>
+    </section>
+
+    <section class="liste-projets" id="listeProjets">
+        <!-- Les projets seront chargés ici dynamiquement -->
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Charger tous les projets au démarrage
+            chargerProjets();
+            
+            // Écouter le clic sur le bouton Filtrer
+            document.getElementById('filtrerBtn').addEventListener('click', function() {
+                chargerProjets();
+            });
+        });
+
+        function chargerProjets() {
+            const domaine = document.getElementById('domaine').value;
+            const listeProjets = document.getElementById('listeProjets');
+            
+            // Afficher un indicateur de chargement
+            listeProjets.innerHTML = '<p>Chargement des projets...</p>';
+            
+            // Envoyer la requête au serveur
+            fetch('recherche.php?domaine=' + encodeURIComponent(domaine))
+                .then(response => response.json())
+                .then(data => {
+                    if (data.length === 0) {
+                        listeProjets.innerHTML = '<p>Aucun projet trouvé.</p>';
+                        return;
+                    }
+                    
+                    let html = '';
+                    data.forEach(projet => {
+                        html += `
+                            <div class="projet">
+                                <h3>${projet.titre}</h3>
+                                <p><strong>Domaine :</strong> ${projet.domaine}</p>
+                                <p><strong>Budget recherché :</strong> ${projet.budget} €</p>
+                                <button onclick="afficherDetails(${projet.id})">Voir plus</button>
+                            </div>
+                        `;
+                    });
+                    
+                    listeProjets.innerHTML = html;
+                })
+                .catch(error => {
+                    console.error('Erreur:', error);
+                    listeProjets.innerHTML = '<p>Erreur lors du chargement des projets.</p>';
+                });
+        }
+
+        function afficherDetails(idProjet) {
+            // Rediriger vers la page de détails du projet
+            window.location.href = `detprojet.php?id=${idProjet}`;
+        }
+    </script>
+</body>
+</html>

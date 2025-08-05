@@ -1,0 +1,99 @@
+body {
+ text-align: center;
+ background-color: white;
+ font-family: 'Times New Roman', Times, sans-serif;
+}
+
+h1{
+    color: coral;
+    
+}
+
+.logo {
+    text-align: center;
+    color: green;
+}
+
+.P1 {
+ text-align: center;
+ border: black;
+box-shadow: 0 2px 5px rgb(0, 0, 1);
+padding: 10px;
+margin: 1rem auto;
+width: 50%;
+border-radius: 10px;
+}
+
+.P2 {
+ text-align: center;
+ border: black;
+ box-shadow: 0 2px 5px rgb(0, 0, 1);
+padding: 10px;
+margin: 1rem auto;
+width: 50%;
+border-radius: 10px;
+}
+
+.foot {
+background-color: bisque;
+text-align: center;
+padding: 10px;
+margin: 1rem auto;
+width: 50%;
+}
+
+.el {
+background-color: blue;
+opacity: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  }
+
+#bien {
+  background-color: navy;
+  margin: 5px;
+  padding: 0.5%;
+  border-radius: 5%;
+  opacity: 0.6;
+}
+
+#ph {
+  position: right;
+  width: 8%;
+}
+
+.contact {
+  text-align: left;
+}
+
+div a{
+text-decoration: none;
+padding: 2px 2px;
+margin: 1%;
+}
+.head {
+  background-color:antiquewhite;
+}
+
+div img{
+  width: 500px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .P1, .P2 {
+        width: 90%;
+    }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Notifications</title>
+  <link rel="stylesheet" href="notification.css">
+</head>
+<body>
+   <div class="head">
+ <img src="meet.jpg" alt="Invest Meet" id="ph"> <h2 class="logo"> INVEST MEET </h2> 
+    </div>
+    
+  <header><h1>Mes Notifications</h1></header>
+  <div class="container">
+    <div class="notif unread" onclick="marquerLu(this)">📢 Nouveau projet dans votre domaine d’intérêt</div>
+    <div class="notif unread" onclick="marquerLu(this)">💬 Vous avez reçu un nouveau message</div>
+    <div class="notif read">✅ Votre projet a été validé par l’admin</div>
+  </div>
+
+  <script>
+    function marquerLu(el) {
+      el.classList.remove('unread');
+      el.classList.add('read');
+    }
+  </script>
+</body>
+</html>

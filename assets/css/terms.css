@@ -1,0 +1,16 @@
+
+    body { font-family: Georgia;  background: #fdfdfd; }
+    h1 { color: #333; }
+    p { margin-bottom: 1rem; line-height: 1.6; }
+  .logo {
+    text-align: center;
+    color: green;
+}
+#ph {
+  width: 8%;
+  text-align: center;
+}
+.head {
+  background-color:antiquewhite;
+  text-align: center;
+}

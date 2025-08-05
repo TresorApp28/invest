@@ -1,0 +1,75 @@
+.logo {
+    text-align: center;
+    color: green;
+}
+#ph {
+  width: 8%;
+  text-align: center;
+}
+.head {
+  background-color:antiquewhite;
+  text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #004080;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.mes-projets {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.nouveau-projet {
+    background-color: #94b4ae;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.projet {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.actions {
+    margin-top: 15px;
+}
+
+.actions button {
+    margin-right: 10px;
+    padding: 5px 10px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background-color: #0066cc;
+}
